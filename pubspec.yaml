@@ -1,0 +1,28 @@
+name: plant_disease_app
+description: Plant Disease Recognition - On-Device TFLite Android App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  tflite_flutter: ^0.11.0        # On-device TFLite inference
+  image_picker: ^1.1.2           # Gallery + camera
+  image: ^4.1.7                  # Image preprocessing (resize, normalize)
+  google_fonts: ^6.2.1
+  permission_handler: ^11.3.1
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/model/
